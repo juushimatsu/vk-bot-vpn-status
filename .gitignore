@@ -1,0 +1,25 @@
+# Environment / secrets
+.env
+vk_bot/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+
+# Database
+data/bot.db
+
+# Generated QR codes
+media/qr/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temp files
+*.zip
